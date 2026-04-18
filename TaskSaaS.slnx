@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TaskSaaS.Api/TaskSaaS.Api.csproj" />
+    <Project Path="src/TaskSaaS.Application/TaskSaaS.Application.csproj" />
+    <Project Path="src/TaskSaaS.Domain/TaskSaaS.Domain.csproj" />
+    <Project Path="src/TaskSaaS.Infrastructure/TaskSaaS.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TaskSaaS.Application.Tests/TaskSaaS.Application.Tests.csproj" />
+  </Folder>
+</Solution>

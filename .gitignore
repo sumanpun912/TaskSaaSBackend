@@ -1,0 +1,52 @@
+# --- .NET ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+out/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.nupkg
+*.snupkg
+**/project.lock.json
+**/project.fragment.lock.json
+artifacts/
+TestResults/
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# NuGet
+**/packages/*
+!**/packages/build/
+
+# --- Environment & secrets (API config) ---
+.env
+.env.*.local
+!.env.example
+
+# --- IDE ---
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# VS Code: keep shared settings if you add them; ignore personal workspace storage
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Docker / misc ---
+*.log
